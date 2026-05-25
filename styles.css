@@ -1,0 +1,26 @@
+body{margin:0;background:#0b0b0b;color:white;font-family:Arial}
+.nav{display:flex;justify-content:space-between;padding:16px;border-bottom:1px solid #222;position:sticky;top:0;background:black}
+.links button{background:none;border:none;color:white;margin:0 6px;opacity:.6;cursor:pointer;font-size:11px}
+.page{display:none;padding:40px}
+.page.active{display:block}
+
+.hero{height:70vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;text-align:center}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(45deg,#111,#000)}
+.glitch{font-size:70px;letter-spacing:10px;animation:glitch 2s infinite;z-index:2}
+@keyframes glitch{0%{transform:translate(0)}20%{transform:translate(-2px,2px)}40%{transform:translate(2px,-2px)}60%{transform:translate(-1px,1px)}100%{transform:translate(0)}}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card,.issue{border:1px solid #222;padding:18px;background:#111;cursor:pointer}
+
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery img{width:100%;cursor:pointer}
+
+#viewer{display:none;position:fixed;inset:0;background:black;justify-content:center;align-items:center}
+#viewer img{max-width:90%}
+
+#flipbook{display:none;position:fixed;inset:0;background:black;flex-direction:column;justify-content:center;align-items:center}
+.book{display:flex;gap:20px;align-items:center}
+.pageFlip{width:300px;height:400px;border:1px solid #333;display:flex;align-items:center;justify-content:center;background:#111}
+
+.reveal{opacity:0;transform:translateY(20px);transition:1s}
+.reveal.show{opacity:1;transform:translateY(0)}
