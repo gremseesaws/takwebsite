@@ -1,0 +1,37 @@
+<!doctype html><html><head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HEARTATAK</title>
+<link rel="stylesheet" href="styles.css"></head><body>
+<nav><div class="logo">HEARTATAK</div>
+<div class="menu"><a href="#issues">Issues</a><a href="#gallery">Gallery</a><a href="#music">Music</a><a href="#about">About</a></div></nav>
+
+<section class="hero">
+<div class="overlay"></div>
+<div class="hero-content">
+<p class="eyebrow">YOUTH. CULTURE. CREATIVITY.</p>
+<h1>HEARTATAK</h1>
+<p class="sub">A youth-led editorial platform for music, photography, fashion, and art.</p>
+</div></section>
+
+<section class="split" id="issues">
+<div><span>ISSUE 01</span><h2>KILL THE SYSTEM</h2><p>A collectible editorial issue exploring youth identity and creative rebellion.</p><button onclick="openBook()">READ ISSUE</button></div>
+<div class="cover"></div></section>
+
+<section class="gallery-wrap" id="gallery">
+<h2>Photography</h2>
+<div class="gallery">
+<img src="https://picsum.photos/900/1200?1" onclick="view(this.src)">
+<img src="https://picsum.photos/900/1200?2" onclick="view(this.src)">
+<img src="https://picsum.photos/900/1200?3" onclick="view(this.src)">
+</div></section>
+
+<section class="split" id="music">
+<div><h2>HEARTATAK Collective</h2><p>Underground artists, visuals, and sounds.</p></div>
+<div class="artist">EROS / ANT / STRAWBERRY</div></section>
+
+<section id="about" class="about"><h2>About</h2><p>HEARTATAK exists to spotlight young creators through photography, music, fashion and culture.</p></section>
+
+<div id="viewer" onclick="closeView()"><img id="viewerImg"></div>
+<div id="book"><div class="book-inner"><button onclick="flip(-1)">←</button><div id="page"></div><button onclick="flip(1)">→</button></div><button onclick="closeBook()">Close</button></div>
+
+<script src="script.js"></script></body></html>
